@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>For Mtam 💖</title>
+
+  <link rel="stylesheet" href="./css/style.css">
+
+  <!-- FONT -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <div class="overlay"></div>
+
+  <!-- NHẠC -->
+  <!-- NHẠC -->
+<audio id="bgMusic" loop>
+
+  <source
+    src="./music/love-story.mp3"
+    type="audio/mp3"
+  >
+
+</audio>
+
+<button id="musicBtn">
+  🎵 Bật nhạc
+</button>
+
+  <div class="container">
+
+    <div class="card">
+
+      <h1>💖 Form dành cho iuuu 💖</h1>
+
+      <!-- FORM -->
+      <div id="questionBox">
+
+        <h2 id="question"></h2>
+
+        <textarea
+          id="answer"
+          placeholder="Nhập câu trả lời tại đây..."
+        ></textarea>
+
+        <button onclick="nextQuestion()">
+          Tiếp tục ✨
+        </button>
+
+      </div>
+
+      <!-- MESSAGE -->
+      <div id="messageBox" class="hidden">
+
+        <h2 id="specialMessage"></h2>
+
+        <button onclick="showQuestion()">
+          Nhấn tiếp 💌
+        </button>
+
+      </div>
+
+      <!-- LETTER -->
+      <div id="letterBox" class="hidden letter">
+
+        <h1>💌 Gửi iuuu 💌</h1>
+
+        <p>
+          Cảm ơn vì đã trả lời chiếc form này 💖<br><br>
+
+          Dù thế nào mtam vẫn rất quý iuuu ✨<br><br>
+
+          Mong rằng tụi mình sẽ luôn vui vẻ và có nhiều kỷ niệm đẹp 💞
+        </p>
+
+        <img src="./images/letter.jpg">
+
+        <p class="cute">
+          from mtam with loveee 💗
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+        <!-- ẢNH -->
+        <img src="./images/IMG_2326.JPG">
+
+        <p class="cute">
+          from mtam with loveee 💗
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="./js/script.js"></script>
+
+</body>
+</html>
